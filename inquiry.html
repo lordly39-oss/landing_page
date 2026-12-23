@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>매물 문의 - 솔올 공인중개사 사무소</title>
+  <meta name="description" content="강릉 전 지역 아파트, 주택, 상가, 토지, 오피스텔 매수·임차·매도·임대 문의를 남겨주세요. 솔올공인중개사사무소가 빠르게 상담해 드립니다.">
+  <meta name="naver-site-verification" content="477b8a59daddb680cb4bc307addc6ff9">
+  <meta name="google-site-verification" content="fde78a0c7c7adb5f">
+  <link rel="canonical" href="https://landing-page-one-lyart-17.vercel.app/inquiry">
+  <style>
+    @layer base {
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        overscroll-behavior: none;
+      }
+
+      main> :first-child {
+        margin-top: 0 !important;
+      }
+
+      main> :last-child {
+        margin-bottom: 0 !important;
+      }
+    }
+
+    ::-webkit-scrollbar {
+      display: none;
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(16px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .animate-fade-in-up {
+      animation: fadeInUp 0.6s ease-out forwards;
+      opacity: 0;
+    }
+  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap"
+    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0"
+    rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            "surface-bright": "#f9f9ff",
+            "surface-variant": "#e0e2ec",
+            "inverse-on-surface": "#eff0fa",
+            "tertiary-fixed": "#ffdbc8",
+            "surface-tint": "#005bbe",
+            "on-surface": "#181c23",
+            "primary-fixed": "#d7e2ff",
+            "on-tertiary": "#ffffff",
+            "surface-gray": "#F2F4F6",
+            "on-surface-variant": "#414754",
+            "error": "#ba1a1a",
+            "on-error-container": "#93000a",
+            "on-primary-container": "#fefcff",
+            "tertiary": "#944600",
+            "primary-container": "#1071e5",
+            "surface-dim": "#d8d9e3",
+            "on-primary": "#ffffff",
+            "inverse-primary": "#acc7ff",
+            "on-tertiary-fixed-variant": "#743500",
+            "on-secondary": "#ffffff",
+            "secondary-fixed": "#dae2ff",
+            "surface-container-highest": "#e0e2ec",
+            "text-primary": "#191F28",
+            "surface-container-lowest": "#ffffff",
+            "secondary-fixed-dim": "#b2c5ff",
+            "secondary": "#0453cd",
+            "primary": "#0059b9",
+            "tertiary-fixed-dim": "#ffb689",
+            "surface-container-low": "#f2f3fd",
+            "surface-container": "#ecedf7",
+            "on-secondary-container": "#fefcff",
+            "error-container": "#ffdad6",
+            "tertiary-container": "#ba5900",
+            "outline-variant": "#c1c6d6",
+            "surface-container-high": "#e6e8f2",
+            "on-primary-fixed-variant": "#004491",
+            "on-secondary-fixed-variant": "#0040a2",
+            "inverse-surface": "#2d3038",
+            "on-background": "#181c23",
+            "secondary-container": "#356ee7",
+            "on-error": "#ffffff",
+            "background": "#f9f9ff",
+            "on-primary-fixed": "#001a40",
+            "primary-fixed-dim": "#acc7ff",
+            "surface": "#f9f9ff",
+            "text-secondary": "#4E5968",
+            "on-tertiary-fixed": "#311300",
+            "on-secondary-fixed": "#001848",
+            "on-tertiary-container": "#fffbff",
+            "outline": "#727785",
+            "border-subtle": "#E5E8EB",
+            "action-gold": "#FFB800"
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          spacing: {
+            "gutter": "24px",
+            "margin-mobile": "20px",
+            "stack-md": "16px",
+            "stack-sm": "8px",
+            "container-max": "1200px",
+            "stack-lg": "32px",
+            "section-gap": "80px"
+          },
+          fontFamily: {
+            "headline-md": ["Plus Jakarta Sans"],
+            "body-sm": ["Plus Jakarta Sans"],
+            "body-md": ["Plus Jakarta Sans"],
+            "headline-lg-mobile": ["Plus Jakarta Sans"],
+            "label-sm": ["Plus Jakarta Sans"],
+            "label-md": ["Plus Jakarta Sans"],
+            "headline-lg": ["Plus Jakarta Sans"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "headline-sm": ["Plus Jakarta Sans"]
+          },
+          fontSize: {
+            "headline-md": ["28px", { "lineHeight": "1.3", "fontWeight": "700" }],
+            "body-sm": ["14px", { "lineHeight": "1.5", "fontWeight": "400" }],
+            "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+            "headline-lg-mobile": ["32px", { "lineHeight": "1.2", "fontWeight": "700" }],
+            "label-sm": ["12px", { "lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "500" }],
+            "label-md": ["14px", { "lineHeight": "1.2", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "headline-lg": ["40px", { "lineHeight": "1.2", "fontWeight": "700" }],
+            "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+            "headline-sm": ["20px", { "lineHeight": "1.4", "fontWeight": "600" }]
+          }
+        }
+      }
+    };
+  </script>
+</head>
+
+<body class="bg-surface font-body-md text-on-surface pb-20 md:pb-0" data-mode="connect">
+  <header
+    class="fixed top-0 w-full z-50 bg-surface-container-lowest/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]">
+    <div class="h-20 max-w-[1200px] mx-auto px-gutter flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-stack-md">
+        <img alt="솔올공인중개사사무소 로고" class="w-10 h-10 rounded-full object-cover"
+          src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrHIcD1D5t8xoGFRKgmfP2sNsI8dVfBh9-GAvVnXQWQmtDpa2BII_Y0Y-XJfxVJ6wTXTaRFcGhWPiOBWcCGPR--XXaF0MFOa-matGLxVM1-o3u43ALhaRo8LTyaYIXY1aezAA-XtaoV3_Q42Nma_jhVdT6bmsC2r_DCxxceUYVy2P0_Go_95pBrHZQiqz090K2fwlZDpxbmr5ah5SdF15K4C95cFtSQ6dS0LiTwsa-2tMexRkgXf3bkw">
+        <span class="font-headline-sm text-headline-sm text-primary tracking-tight">솔올 공인중개사 사무소</span>
+      </a>
+      <nav class="hidden lg:flex items-center gap-stack-lg" data-active-classes="text-primary font-bold">
+        <a class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors"
+          data-path="home" href="index.html">홈</a>
+        <a aria-current="page" class="transition-colors text-primary font-bold"
+          data-path="inquiry" href="inquiry.html">매물 문의</a>
+        <a class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors"
+          data-path="news" href="news.html">부동산 소식</a>
+        <a class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors"
+          data-path="faq" href="index.html#faq">자주 묻는 질문</a>
+        <a class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors"
+          data-path="contact" href="index.html#contact">고객센터</a>
+      </nav>
+      <div class="flex items-center gap-stack-md">
+        <a href="tel:033-642-8606"
+          class="hidden sm:flex bg-secondary-container text-on-primary px-6 py-3 rounded-xl font-label-md hover:bg-primary transition-all shadow-sm items-center gap-2">
+          <span class="material-symbols-outlined text-[20px]">call</span>
+          전화 상담
+        </a>
+        <a href="admin.html"
+          class="hidden sm:flex border border-border-subtle text-on-surface-variant hover:text-primary px-4 py-3 rounded-xl font-label-md hover:bg-surface-container transition-all">
+          관리자
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="w-full pt-20">
+    <!-- Hero Banner -->
+    <section class="w-full bg-surface-container-lowest border-b border-border-subtle py-14 md:py-20">
+      <div class="max-w-container-max mx-auto px-gutter text-center animate-fade-in-up">
+        <div
+          class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 text-primary text-label-sm font-semibold mb-4">
+          <span class="material-symbols-outlined text-[18px]">real_estate_agent</span>
+          <span>강릉 전 지역 매물 문의</span>
+        </div>
+        <h1 class="font-headline-lg text-3xl md:text-headline-lg text-on-surface mb-stack-sm font-bold">
+          원하시는 조건을 남겨주세요
+        </h1>
+        <p class="font-body-md md:font-body-lg text-body-md md:text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+          강릉 전 지역 아파트·주택·상가·토지·오피스텔의 매수·임차·매도·임대 문의를 접수하고 있습니다.
+          꼼꼼하게 확인 후 빠르게 연락드리겠습니다.
+        </p>
+      </div>
+    </section>
+
+    <!-- Main Form + Contact Info -->
+    <section class="py-12 md:py-section-gap bg-surface w-full">
+      <div class="max-w-container-max mx-auto px-gutter">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-stack-lg items-start">
+          <!-- Inquiry Form Column -->
+          <div class="lg:col-span-2">
+            <div
+              class="bg-surface-container-lowest rounded-3xl border border-border-subtle p-6 sm:p-10 shadow-[0_4px_24px_rgba(0,0,0,0.03)]">
+              <div id="inquiry-form-wrapper">
+                <div class="mb-8 pb-5 border-b border-border-subtle">
+                  <h2 class="font-headline-md text-xl sm:text-headline-md text-on-surface mb-1">매물 문의서 작성</h2>
+                  <p class="font-body-sm text-body-sm text-on-surface-variant">
+                    <span class="text-error font-semibold">*</span> 표시는 필수 입력 항목입니다.
+                  </p>
+                </div>
+
+                <form id="inquiry-form" class="space-y-6" novalidate>
+                  <!-- 문의 유형 -->
+                  <div>
+                    <label class="block font-label-md text-label-md text-on-surface mb-3">
+                      문의 유형 <span class="text-error">*</span>
+                    </label>
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-3" role="radiogroup" aria-label="문의 유형">
+                      <label class="cursor-pointer">
+                        <input type="radio" name="inquiryType" value="매수" class="peer sr-only" checked>
+                        <div
+                          class="text-center py-3 px-4 rounded-xl border border-border-subtle bg-surface font-label-md text-label-md text-on-surface-variant transition-all hover:border-primary/50 peer-checked:bg-primary peer-checked:text-on-primary peer-checked:border-primary peer-checked:shadow-sm">
+                          매수
+                        </div>
+                      </label>
+                      <label class="cursor-pointer">
+                        <input type="radio" name="inquiryType" value="임차" class="peer sr-only">
+                        <div
+                          class="text-center py-3 px-4 rounded-xl border border-border-subtle bg-surface font-label-md text-label-md text-on-surface-variant transition-all hover:border-primary/50 peer-checked:bg-primary peer-checked:text-on-primary peer-checked:border-primary peer-checked:shadow-sm">
+                          임차
+                        </div>
+                      </label>
+                      <label class="cursor-pointer">
+                        <input type="radio" name="inquiryType" value="매도" class="peer sr-only">
+                        <div
+                          class="text-center py-3 px-4 rounded-xl border border-border-subtle bg-surface font-label-md text-label-md text-on-surface-variant transition-all hover:border-primary/50 peer-checked:bg-primary peer-checked:text-on-primary peer-checked:border-primary peer-checked:shadow-sm">
+                          매도
+                        </div>
+                      </label>
+                      <label class="cursor-pointer">
+                        <input type="radio" name="inquiryType" value="임대" class="peer sr-only">
+                        <div
+                          class="text-center py-3 px-4 rounded-xl border border-border-subtle bg-surface font-label-md text-label-md text-on-surface-variant transition-all hover:border-primary/50 peer-checked:bg-primary peer-checked:text-on-primary peer-checked:border-primary peer-checked:shadow-sm">
+                          임대
+                        </div>
+                      </label>
+                    </div>
+                  </div>
+
+                  <!-- 희망 지역 & 매물 종류 -->
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                    <div>
+                      <label for="region" class="block font-label-md text-label-md text-on-surface mb-2">
+                        희망 지역 <span class="text-error">*</span>
+                      </label>
+                      <select id="region" name="region" required
+                        class="w-full h-12 px-4 rounded-xl border border-border-subtle bg-surface text-on-surface focus:outline-none focus:ring-2 focus:ring-primary/40 focus:border-primary text-body-sm">
+                        <option value="강릉 전 지역">강릉 전 지역</option>
+                        <option value="유천지구">유천지구</option>
+                        <option value="교동">교동</option>
+                        <option value="포남동">포남동</option>
+                        <option value="홍제동">홍제동</option>
+                        <option value="주문진">주문진</option>
+                        <option value="기타">기타 (직접 입력)</option>
+                      </select>
+                      <div id="custom-region-wrapper" class="mt-3 hidden">
+                        <input type="text" id="customRegion" name="customRegion"
+                          placeholder="원하시는 동·읍·면 지역을 직접 입력해 주세요"
+                          class="w-full h-12 px-4 rounded-xl border border-border-subtle bg-surface text-on-surface focus:outline-none focus:ring-2 focus:ring-primary/40 focus:border-primary text-body-sm">
+                      </div>
+                    </div>
+
+                    <div>
+                      <label for="propertyType" class="block font-label-md text-label-md text-on-surface mb-2">
+                        매물 종류 <span class="text-error">*</span>
+                      </label>
+                      <select id="propertyType" name="propertyType" required
+                        class="w-full h-12 px-4 rounded-xl border border-border-subtle bg-surface text-on-surface focus:outline-none focus:ring-2 focus:ring-primary/40 focus:border-primary text-body-sm">
+                        <option value="아파트">아파트</option>
+                        <option value="주택">주택</option>
+                        <option value="상가">상가</option>
+                        <option value="토지">토지</option>
+                        <option value="오피스텔">오피스텔</option>
+                      </select>
+                    </div>
+                  </div>
+
+                  <!-- 희망 예산 / 보증금·월세 -->
+                  <div>
+                    <label for="budget" class="block font-label-md text-label-md text-on-surface mb-2">
+                      희망 예산 / 보증금·월세 <span class="text-error">*</span>
+                    </label>
+                    <input type="text" id="budget" name="budget" required
+                      placeholder="예: 매매 3억~4억 원 또는 보증금 2,000만 / 월세 100만"
+                      class="w-full h-12 px-4 rounded-xl border border-border-subtle bg-surface text-on-surface focus:outline-none focus:ring-2 focus:ring-primary/40 focus:border-primary text-body-sm">
+                    <p id="budget-helper" class="mt-2 text-label-sm font-label-sm text-on-surface-variant">
+                      대략적인 금액 범위를 적어주시면 조건에 맞는 매물을 더 정확히 추천해 드립니다.
+                    </p>
+                  </div>
+
+                  <!-- 연락처 -->
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                    <div>
+                      <label for="contactName" class="block font-label-md text-label-md text-on-surface mb-2">
+                        이름 <span class="text-error">*</span>
+                      </label>
+                      <input type="text" id="contactName" name="contactName" required placeholder="성함을 입력해 주세요"
+                        class="w-full h-12 px-4 rounded-xl border border-border-subtle bg-surface text-on-surface focus:outline-none focus:ring-2 focus:ring-primary/40 focus:border-primary text-body-sm">
+                    </div>
+
+                    <div>
+                      <label for="contactPhone" class="block font-label-md text-label-md text-on-surface mb-2">
+                        전화번호 <span class="text-error">*</span>
+                      </label>
+                      <input type="tel" id="contactPhone" name="contactPhone" required inputmode="tel"
+                        placeholder="예: 010-1234-5678"
+                        class="w-full h-12 px-4 rounded-xl border border-border-subtle bg-surface text-on-surface focus:outline-none focus:ring-2 focus:ring-primary/40 focus:border-primary text-body-sm">
+                    </div>
+                  </div>
+
+                  <!-- 상세 요청사항 -->
+                  <div>
+                    <label for="details" class="block font-label-md text-label-md text-on-surface mb-2">
+                      상세 요청사항
+                    </label>
+                    <textarea id="details" name="details" rows="5"
+                      placeholder="희망 면적(평형), 층수, 입주·계약 시기, 주차·학군·업종 등 추가로 원하시는 조건이나 매도·임대 매물 정보를 자유롭게 작성해 주세요."
+                      class="w-full p-4 rounded-xl border border-border-subtle bg-surface text-on-surface focus:outline-none focus:ring-2 focus:ring-primary/40 focus:border-primary text-body-sm resize-y"></textarea>
+                  </div>
+
+                  <!-- 개인정보 수집 동의 -->
+                  <div class="bg-surface rounded-2xl border border-border-subtle p-4 sm:p-5">
+                    <label class="flex items-start gap-3 cursor-pointer">
+                      <input type="checkbox" id="privacyConsent" name="privacyConsent" required
+                        class="mt-1 w-4 h-4 rounded border-border-subtle text-primary focus:ring-primary/50 shrink-0">
+                      <span class="text-body-sm font-body-sm text-on-surface leading-relaxed">
+                        <span class="text-error font-semibold">*</span>
+                        개인정보 수집 및 이용에 동의합니다.
+                      </span>
+                    </label>
+                    <details class="mt-3 pl-7">
+                      <summary class="text-label-sm font-label-sm text-primary cursor-pointer hover:underline">
+                        수집·이용 안내 보기
+                      </summary>
+                      <div class="mt-2 text-label-sm font-label-sm text-on-surface-variant leading-relaxed space-y-1">
+                        <p>• 수집 항목: 이름, 전화번호, 문의 유형, 희망 지역, 매물 종류, 예산 및 상세 요청사항</p>
+                        <p>• 수집 목적: 부동산 매물 추천 및 매수·임차·매도·임대 상담 진행</p>
+                        <p>• 보유 및 이용 기간: 상담 완료 후 지체 없이 파기 (본 페이지는 입력 내용을 외부 서버나 공개 저장소에 자동 저장하지 않습니다.)</p>
+                      </div>
+                    </details>
+                  </div>
+
+                  <!-- 에러 안내 -->
+                  <div id="form-error" role="alert"
+                    class="hidden p-4 rounded-xl bg-error-container text-on-error-container text-body-sm font-body-sm">
+                  </div>
+
+                  <!-- 제출 / 전화 버튼 -->
+                  <div class="flex flex-col sm:flex-row gap-3 pt-2">
+                    <button type="submit"
+                      class="flex-1 bg-primary hover:bg-secondary text-on-primary font-label-md text-label-md py-4 px-6 rounded-xl shadow-sm transition-all flex items-center justify-center gap-2 min-h-[52px]">
+                      <span class="material-symbols-outlined text-[20px]">send</span>
+                      매물 문의 접수하기
+                    </button>
+                    <a href="tel:033-642-8606"
+                      class="sm:w-auto bg-action-gold hover:bg-[#e6a600] text-on-tertiary-fixed font-label-md text-label-md py-4 px-6 rounded-xl shadow-sm transition-all flex items-center justify-center gap-2 min-h-[52px]">
+                      <span class="material-symbols-outlined text-[20px]">call</span>
+                      바로 전화 연결
+                    </a>
+                  </div>
+                </form>
+              </div>
+
+              <!-- Confirmation / Handoff View -->
+              <div id="inquiry-result" class="hidden space-y-6">
+                <div class="text-center py-4">
+                  <div
+                    class="w-16 h-16 rounded-2xl bg-primary/10 text-primary flex items-center justify-center mx-auto mb-4">
+                    <span class="material-symbols-outlined text-[36px]">check_circle</span>
+                  </div>
+                  <h2 class="font-headline-md text-2xl text-on-surface mb-2">문의 내용이 정리되었습니다</h2>
+                  <p class="font-body-sm text-body-sm text-on-surface-variant max-w-lg mx-auto leading-relaxed">
+                    아래 내용을 확인하신 뒤 <strong>문자로 바로 보내기</strong> 또는 <strong>전화 연결</strong>을 눌러주시면
+                    담당 공인중개사가 즉시 확인 후 상담해 드립니다.
+                  </p>
+                </div>
+
+                <div class="bg-surface rounded-2xl border border-border-subtle p-5 sm:p-6">
+                  <div class="flex items-center justify-between mb-3 pb-3 border-b border-border-subtle/70">
+                    <span class="font-label-md text-label-md text-on-surface">작성한 문의 요약</span>
+                    <button type="button" id="copy-summary-btn"
+                      class="inline-flex items-center gap-1 text-label-sm font-label-sm text-primary hover:text-secondary transition-colors">
+                      <span class="material-symbols-outlined text-[16px]">content_copy</span>
+                      <span id="copy-summary-label">내용 복사</span>
+                    </button>
+                  </div>
+                  <pre id="inquiry-summary-text"
+                    class="whitespace-pre-wrap break-words font-body-sm text-body-sm text-on-surface-variant leading-relaxed m-0"></pre>
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-3">
+                  <a id="sms-send-link" href="sms:033-642-8606"
+                    class="flex-1 bg-primary hover:bg-secondary text-on-primary font-label-md text-label-md py-4 px-6 rounded-xl shadow-sm transition-all flex items-center justify-center gap-2 min-h-[52px]">
+                    <span class="material-symbols-outlined text-[20px]">sms</span>
+                    문자로 바로 보내기
+                  </a>
+                  <a href="tel:033-642-8606"
+                    class="flex-1 bg-action-gold hover:bg-[#e6a600] text-on-tertiary-fixed font-label-md text-label-md py-4 px-6 rounded-xl shadow-sm transition-all flex items-center justify-center gap-2 min-h-[52px]">
+                    <span class="material-symbols-outlined text-[20px]">phone_in_talk</span>
+                    033-642-8606 전화 연결
+                  </a>
+                </div>
+
+                <div class="text-center pt-2">
+                  <button type="button" id="edit-inquiry-btn"
+                    class="inline-flex items-center gap-1 font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors">
+                    <span class="material-symbols-outlined text-[18px]">edit</span>
+                    내용 수정하기
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sidebar Contact Card -->
+          <aside class="lg:col-span-1 space-y-6 lg:sticky lg:top-28">
+            <div class="bg-primary text-on-primary rounded-3xl p-7 shadow-md relative overflow-hidden">
+              <div
+                class="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxwYXRoIGQ9Ik0zNiAzNHYtNGgtMnY0aC00djJoNHY0aDJ2LTRoNHYtMmgtNHptMC0zMFYwaC0ydjRoLTR2Mmg0djRoMnYtNGg0VjRoLTR6bS0yMCAyMHYtNGgtMnY0SC41djJoNHY0aDJ2LTRoNHYtMmgtNHptMjAgMjB2LTRoLTJ2NEgyNHYyaDR2NGgydi00aDR2LTJoLTR6IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuMDUiLz48L2c+PC9zdmc+')] opacity-25">
+              </div>
+              <div class="relative z-10">
+                <span class="inline-flex items-center gap-1.5 text-label-sm font-label-sm text-on-primary/80 mb-2">
+                  <span class="material-symbols-outlined text-[18px]">support_agent</span>
+                  빠른 전화 상담
+                </span>
+                <p class="font-body-sm text-body-sm text-on-primary/85 mb-5 leading-relaxed">
+                  급한 매물 확인이나 방문 예약은 전화로 문의하시면 가장 빠르게 안내해 드립니다.
+                </p>
+                <div class="bg-surface text-on-surface rounded-2xl p-5 text-center shadow-sm">
+                  <p class="font-label-sm text-label-sm text-on-surface-variant mb-1">대표전화</p>
+                  <div class="text-primary font-headline-md text-headline-md tracking-tight mb-4">033-642-8606</div>
+                  <a href="tel:033-642-8606"
+                    class="w-full bg-action-gold text-on-tertiary-fixed font-label-md text-label-md py-3.5 rounded-xl shadow-sm hover:bg-[#e6a600] transition-colors flex justify-center items-center gap-2 min-h-[44px]">
+                    <span class="material-symbols-outlined text-[20px]">phone_in_talk</span>
+                    바로 전화 연결하기
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-surface-container-lowest rounded-3xl border border-border-subtle p-7 space-y-5 shadow-sm">
+              <h3 class="font-headline-sm text-headline-sm text-on-surface">오시는 길 및 영업 안내</h3>
+              <div class="space-y-4">
+                <div class="flex items-start gap-3">
+                  <div class="w-10 h-10 rounded-xl bg-primary/10 text-primary flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-[20px]">location_on</span>
+                  </div>
+                  <div>
+                    <p class="font-label-md text-label-md text-on-surface mb-0.5">주소</p>
+                    <p class="font-body-sm text-body-sm text-on-surface-variant">강원특별자치도 강릉시 선수촌로 69, 209호(홍제동)</p>
+                  </div>
+                </div>
+                <div class="flex items-start gap-3">
+                  <div class="w-10 h-10 rounded-xl bg-secondary/10 text-secondary flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-[20px]">schedule</span>
+                  </div>
+                  <div>
+                    <p class="font-label-md text-label-md text-on-surface mb-0.5">영업시간</p>
+                    <p class="font-body-sm text-body-sm text-on-surface-variant">평일 09:00 - 18:00<br>주말 및 공휴일 사전 예약 상담 가능</p>
+                  </div>
+                </div>
+                <div class="flex items-start gap-3">
+                  <div class="w-10 h-10 rounded-xl bg-tertiary/10 text-tertiary flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-[20px]">local_parking</span>
+                  </div>
+                  <div>
+                    <p class="font-label-md text-label-md text-on-surface mb-0.5">주차 안내</p>
+                    <p class="font-body-sm text-body-sm text-on-surface-variant">건물 내 무료 주차 가능</p>
+                  </div>
+                </div>
+              </div>
+              <div class="pt-4 border-t border-border-subtle">
+                <a href="index.html#faq"
+                  class="inline-flex items-center gap-1 font-label-md text-label-md text-primary hover:text-secondary transition-colors">
+                  자주 묻는 질문 보기
+                  <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <nav
+    class="md:hidden fixed bottom-0 left-0 right-0 z-50 bg-surface-container-lowest/95 backdrop-blur-md border-t border-border-subtle flex justify-around items-center h-16 px-2">
+    <a href="index.html"
+      class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary gap-1 py-1 flex-1">
+      <span class="material-symbols-outlined text-[22px]">home</span>
+      <span class="text-[11px] font-medium">홈</span>
+    </a>
+    <a href="inquiry.html" class="flex flex-col items-center justify-center text-primary gap-1 py-1 flex-1">
+      <span class="material-symbols-outlined text-[22px]">real_estate_agent</span>
+      <span class="text-[11px] font-medium">매물문의</span>
+    </a>
+    <a href="news.html"
+      class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary gap-1 py-1 flex-1">
+      <span class="material-symbols-outlined text-[22px]">newspaper</span>
+      <span class="text-[11px] font-medium">부동산소식</span>
+    </a>
+    <a href="tel:033-642-8606"
+      class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary gap-1 py-1 flex-1">
+      <span class="material-symbols-outlined text-[22px]">call</span>
+      <span class="text-[11px] font-medium">전화상담</span>
+    </a>
+    <a href="admin.html"
+      class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary gap-1 py-1 flex-1">
+      <span class="material-symbols-outlined text-[22px]">manage_accounts</span>
+      <span class="text-[11px] font-medium">관리자</span>
+    </a>
+  </nav>
+
+  <footer class="w-full bg-surface-container-low py-section-gap border-t border-border-subtle">
+    <div class="max-w-[1200px] mx-auto px-gutter">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-stack-lg mb-stack-lg">
+        <div class="flex flex-col gap-stack-sm">
+          <span class="font-headline-sm text-headline-sm text-on-surface">솔올공인중개사사무소</span>
+          <p class="text-body-sm font-body-sm text-on-surface-variant">강릉 지역 최고의 부동산 파트너로서 신뢰와 정직으로 보답하겠습니다.</p>
+        </div>
+        <div class="flex flex-col gap-stack-sm">
+          <span class="font-label-md text-label-md text-on-surface uppercase">주소ㅣ연락처</span>
+          <p class="text-body-sm font-body-sm text-on-surface-variant">강원특별자치도 강릉시 선수촌로 69, 209호 ㅣ대표전화: 033-642-8606</p>
+        </div>
+        <div class="flex flex-col gap-stack-sm">
+          <span class="font-label-md text-label-md text-on-surface uppercase">영업시간</span>
+          <p class="text-body-sm font-body-sm text-on-surface-variant">평일 09:00 - 18:00 | 주말 및 공휴일 상담 예약 가능</p>
+        </div>
+      </div>
+      <div
+        class="pt-stack-md border-t border-border-subtle flex flex-col sm:flex-row justify-between items-center gap-4 text-label-sm font-label-sm text-on-surface-variant">
+        <div>© 2024 솔올공인중개사사무소. All rights reserved.</div>
+        <a id="agent-login-btn" href="admin.html"
+          class="text-on-surface-variant/60 hover:text-primary transition-colors">Agent Login</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const form = document.getElementById('inquiry-form');
+      const formWrapper = document.getElementById('inquiry-form-wrapper');
+      const resultWrapper = document.getElementById('inquiry-result');
+      const formError = document.getElementById('form-error');
+      const regionSelect = document.getElementById('region');
+      const customRegionWrapper = document.getElementById('custom-region-wrapper');
+      const customRegionInput = document.getElementById('customRegion');
+      const budgetInput = document.getElementById('budget');
+      const budgetHelper = document.getElementById('budget-helper');
+      const summaryTextEl = document.getElementById('inquiry-summary-text');
+      const smsSendLink = document.getElementById('sms-send-link');
+      const copySummaryBtn = document.getElementById('copy-summary-btn');
+      const copySummaryLabel = document.getElementById('copy-summary-label');
+      const editInquiryBtn = document.getElementById('edit-inquiry-btn');
+
+      const budgetHints = {
+        '매수': {
+          placeholder: '예: 매매 3억~4억 원',
+          helper: '희망 매매가 범위를 적어주시면 조건에 맞는 매물을 더 정확히 추천해 드립니다.'
+        },
+        '임차': {
+          placeholder: '예: 보증금 2,000만 / 월세 100만 (또는 전세 2억)',
+          helper: '전세 또는 보증금·월세 희망 범위를 자유롭게 입력해 주세요.'
+        },
+        '매도': {
+          placeholder: '예: 희망 매도가 3억 5,000만 원',
+          helper: '희망 매도 가격이나 협의 가능 여부를 적어주시면 상담에 도움이 됩니다.'
+        },
+        '임대': {
+          placeholder: '예: 보증금 3,000만 / 월세 150만',
+          helper: '희망 보증금·월세(또는 전세가)와 관리비 조건을 입력해 주세요.'
+        }
+      };
+
+      document.querySelectorAll('input[name="inquiryType"]').forEach((radio) => {
+        radio.addEventListener('change', () => {
+          const hint = budgetHints[radio.value];
+          if (hint) {
+            budgetInput.placeholder = hint.placeholder;
+            budgetHelper.textContent = hint.helper;
+          }
+        });
+      });
+
+      regionSelect.addEventListener('change', () => {
+        const isCustom = regionSelect.value === '기타';
+        customRegionWrapper.classList.toggle('hidden', !isCustom);
+        customRegionInput.required = isCustom;
+        if (isCustom) {
+          customRegionInput.focus();
+        } else {
+          customRegionInput.value = '';
+        }
+      });
+
+      function showError(message) {
+        formError.textContent = message;
+        formError.classList.remove('hidden');
+        formError.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+
+      function hideError() {
+        formError.textContent = '';
+        formError.classList.add('hidden');
+      }
+
+      let latestSummary = '';
+
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        hideError();
+
+        const checkedType = document.querySelector('input[name="inquiryType"]:checked');
+        const inquiryType = checkedType ? checkedType.value : '매수';
+        const regionValue = regionSelect.value;
+        const customRegion = customRegionInput.value.trim();
+        const region = regionValue === '기타' ? customRegion : regionValue;
+        const propertyType = document.getElementById('propertyType').value;
+        const budget = budgetInput.value.trim();
+        const contactName = document.getElementById('contactName').value.trim();
+        const contactPhone = document.getElementById('contactPhone').value.trim();
+        const details = document.getElementById('details').value.trim();
+        const consent = document.getElementById('privacyConsent').checked;
+
+        if (regionValue === '기타' && !customRegion) {
+          showError('희망 지역에서 "기타"를 선택하셨습니다. 지역명을 직접 입력해 주세요.');
+          customRegionInput.focus();
+          return;
+        }
+        if (!budget) {
+          showError('희망 예산 또는 보증금·월세를 입력해 주세요.');
+          budgetInput.focus();
+          return;
+        }
+        if (!contactName) {
+          showError('성함을 입력해 주세요.');
+          document.getElementById('contactName').focus();
+          return;
+        }
+        const digitsOnly = contactPhone.replace(/\D/g, '');
+        if (!contactPhone || digitsOnly.length < 9) {
+          showError('연락 가능한 전화번호를 정확히 입력해 주세요.');
+          document.getElementById('contactPhone').focus();
+          return;
+        }
+        if (!consent) {
+          showError('개인정보 수집 및 이용 동의에 체크해 주세요.');
+          document.getElementById('privacyConsent').focus();
+          return;
+        }
+
+        const lines = [
+          '[솔올공인중개사 매물 문의]',
+          `• 문의 유형: ${inquiryType}`,
+          `• 희망 지역: ${region}`,
+          `• 매물 종류: ${propertyType}`,
+          `• 희망 예산: ${budget}`,
+          `• 이름: ${contactName}`,
+          `• 전화번호: ${contactPhone}`,
+          `• 상세 요청: ${details || '없음'}`
+        ];
+        latestSummary = lines.join('\n');
+
+        summaryTextEl.textContent = latestSummary;
+        smsSendLink.href = `sms:033-642-8606?body=${encodeURIComponent(latestSummary)}`;
+
+        formWrapper.classList.add('hidden');
+        resultWrapper.classList.remove('hidden');
+        resultWrapper.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+
+      editInquiryBtn.addEventListener('click', () => {
+        resultWrapper.classList.add('hidden');
+        formWrapper.classList.remove('hidden');
+        formWrapper.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+
+      copySummaryBtn.addEventListener('click', async () => {
+        if (!latestSummary) return;
+        try {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            await navigator.clipboard.writeText(latestSummary);
+          } else {
+            const temp = document.createElement('textarea');
+            temp.value = latestSummary;
+            temp.style.position = 'fixed';
+            temp.style.opacity = '0';
+            document.body.appendChild(temp);
+            temp.select();
+            document.execCommand('copy');
+            document.body.removeChild(temp);
+          }
+          copySummaryLabel.textContent = '복사 완료!';
+          setTimeout(() => {
+            copySummaryLabel.textContent = '내용 복사';
+          }, 2000);
+        } catch (err) {
+          copySummaryLabel.textContent = '직접 선택해 복사';
+          setTimeout(() => {
+            copySummaryLabel.textContent = '내용 복사';
+          }, 2500);
+        }
+      });
+    });
+  </script>
+</body>
+
+</html>
